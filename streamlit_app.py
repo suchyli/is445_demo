@@ -77,9 +77,10 @@ st.header("The Interactive Map of Champaign, IL")
 #Have to convert the below code as Altair
 # I had assisted with an LLM
 gdf_sidewalks = gdf_sidewalks.fillna(0)
-gdf_streetlights = gdf_streetlights["Luminaire_Type"].fillna("Missing Category")
+gdf_streetlights_fixed = gdf_streetlights.fillna({'Luminaire_Type': 'Missing_Values'})
+print(gdf_streetlights_fixed)
 
-gdf_streetlights_alt = gdf_streetlights.to_crs(epsg=4326)
+gdf_streetlights_alt = gdf_streetlights_fixed.to_crs(epsg=4326)
 gdf_sidewalks_alt = gdf_sidewalks.to_crs(epsg=4326)
 
 g_json = gdf_streetlights_alt.__geo_interface__
