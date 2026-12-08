@@ -34,7 +34,7 @@ st.markdown("""Being the fourth most populous city in the state of Illinois outs
             Champaign is the principal city of the Urbana-Champaign area.""")
 
 #The plots here serves as one of a contextual visualization where the city of champaign is located
-st.image("champaign overview map.png", caption="Champaign City General Location")
+st.image("champaign overview map.png", caption="Champaign City General Location", width=400)
 st.image("champaign map 2.png", caption="Map of Champaign on Google Map")
 st.image("champaign-location-map-il.jpg", caption="Map of Champaign")
 
