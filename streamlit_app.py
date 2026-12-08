@@ -29,6 +29,15 @@ url_streetlights = geopandas.read_file('./Streetlights.geojson', drivers="GeoJSO
 gdf_sidewalks = url_sidewalks
 gdf_streetlights = url_streetlights
 
+st.text("The city of Champaign is a city located in Champaign county, which is in the state of Illinois.")
+st.markdown("""Being the fourth most populous city in the state of Illinois outside of the Chicagoland,
+            Champaign is the principal city of the Urbana-Champaign area.""")
+
+#The plots here serves as one of a contextual visualization where the city of champaign is located
+st.image("champaign overview map.png", caption="Champaign City General Location")
+st.image("champaign map 2.png", caption="Map of Champaign on Google Map")
+st.image("champaign-location-map-il.jpg", caption="Map of Champaign")
+
 #The plots that serves as contextual visualization
 #No.1 - For the sidewalks
 fig1, ax1 = plt.subplots(figsize = (10,10))
