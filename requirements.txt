@@ -1,3 +1,8 @@
 streamlit
 altair
 geopandas
+geodatasets
+matplotlib
+contextily
+vega_datasets
+ipywidgets
