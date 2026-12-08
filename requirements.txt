@@ -6,3 +6,4 @@ matplotlib
 contextily
 vega_datasets
 ipywidgets
+fiona
