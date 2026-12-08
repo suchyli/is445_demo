@@ -1,49 +1,4 @@
 # we will often times use an app.py instead of a workbook so here is just a placeholder for that kind of file as well!
-#This is not something I will be needed here; previous code attemps
-"""gdf_streetlights_alt['longitude'] = gdf_streetlights_alt.geometry.x
-gdf_streetlights_alt['latitude'] = gdf_streetlights_alt.geometry.y
-
-interactive_map = alt.Chart(gdf_streetlights_alt).mark_circle(
-    size=20, color='red').encode(
-        longitude="longitude:Q", latitude="latitude:Q",tooltip=["longitude:Q", "latitude:Q"]).properties(
-            width=700, height=500, title="The Streetlights that are in Champaign, IL").interactive()
-
-st.altair_chart(interactive_map, use_container_width=True)
-
-dropdown = alt.binding_select(
-    options=gdf['Luminaire_Type'].unique().tolist(),
-    name='Luminaire Type: ')
-
-selection = alt.selection_point(
-    fields=['Luminaire_Type'],
-    bind=dropdown)
-
-chart = alt.Chart(gdf).mark_circle(size=30).encode(
-    longitude='geometry.x:Q',
-    latitude='geometry.y:Q',
-    color='Luminaire_Type:N').add_params(selection).transform_filter(selection).properties(
-    width=600,
-    height=600
-).interactive()
-
-chart
-
-
-@ipywidgets.interact(btype=gdf_streetlights['Luminaire_Type'].unique())
-def make_plot(btype):
-    gdf_streetlights_selected = gdf_streetlights[gdf_streetlights['Luminaire_Type']==btype]
-    
-    figInteractive, axInteractive = plt.subplots(figsize=(10,10))
-    gdf_streetlights.plot(ax=axInteractive, alpha=0.5)
-    gdf_streetlights_selected.to_crs(epsg=3857).plot(ax=axInteractive, column='Luminaire_Type', cmap='rainbow')
-    
-    ax.set_xlim(-9.824e6, -9.821e6)
-    ax.set_ylim(4.88e6, 4.884e6)
-    
-    ctx.add_basemap(ax=axInteractive, source=ctx.providers.OpenStreetMap.HOT)
-    plt.show()
-#st.pyplot(make_plot)
-"""
 
 #Streamlit
 import streamlit as st
@@ -65,8 +20,8 @@ import altair as alt
 from vega_datasets import data
 
 #The urls to the dataset link
-url_sidewalks = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/33/query?outFields=*&where=1%3D1&f=geojson')
-url_streetlights = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/34/query?outFields=*&where=1%3D1&f=geojson')
+url_sidewalks = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/33/query?outFields=*&where=1%3D1&f=geojson', drivers="GeoJSON")
+url_streetlights = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/34/query?outFields=*&where=1%3D1&f=geojson', drivers="GeoJSON")
 
 #Easier access
 gdf_sidewalks = url_sidewalks
