@@ -1,7 +1,7 @@
 streamlit
 altair
 geopandas
-geodatasets
+#geodatasets
 matplotlib
 contextily
 vega_datasets

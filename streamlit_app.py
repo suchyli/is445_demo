@@ -10,7 +10,7 @@ st.caption("By: Suchy Li")
 
 #The imports for this code (some may not be used)
 import geopandas
-import geodatasets
+#import geodatasets
 import matplotlib.pyplot as plt
 import contextily as ctx
 import ipywidgets
