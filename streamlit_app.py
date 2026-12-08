@@ -22,7 +22,8 @@ from vega_datasets import data
 #The urls to the dataset link
 #url_sidewalks = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/33/query?outFields=*&where=1%3D1&f=geojson', drivers="GeoJSON")
 url_sidewalks = geopandas.read_file('./Sidewalks.geojson', drivers="GeoJSON")
-url_streetlights = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/34/query?outFields=*&where=1%3D1&f=geojson', drivers="GeoJSON")
+#url_streetlights = geopandas.read_file('https://gisportal.champaignil.gov/ms/rest/services/Open_Data/Open_Data/MapServer/34/query?outFields=*&where=1%3D1&f=geojson', drivers="GeoJSON")
+url_streetlights = geopandas.read_file('./Streetlights.geojson', drivers="GeoJSON")
 
 #Easier access
 gdf_sidewalks = url_sidewalks
