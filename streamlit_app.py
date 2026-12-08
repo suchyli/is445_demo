@@ -132,9 +132,13 @@ st.markdown("""
             - Cobra: A streetlight in a shape of a cobra hood that is meant to provide equal amount of lighting to both drivers and person on foot.
             - Globe: A streetlight with a spherical shape mounted on the top of a pole that is meant to provide light in multiple directions. Often used in parks.
             - Teardrop: A streetlight with a water droplet shape usually in a high pole with a downward position, usually having the light face downward and light up the surrounding area.
+            - Acorn: A classic, globe-shaped streetlights that looks like, well, an acorn.
             - Null: No specific form of streetlights that are either CObra, Globe, or Teardrop.
             - Cobra/Globe: A combination of a Cobra and Globe streetlight design.
             - Cobra/Teardrop: A combination of a Cobra and Teardrop design.
+            - Teardrop/Teardrop: A more decorative form of a normal teardrop type.
+            - Other: A category where the streetlights' luminiare type does not fit or match the description of the other categories of luminiare type.
+            - _____/Missing_Values: A category where the streetlights are documented, but they are flagged as NaN due to missing values.
             """)
             
 st.markdown("""
