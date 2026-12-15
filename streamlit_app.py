@@ -29,17 +29,30 @@ url_streetlights = geopandas.read_file('./Streetlights.geojson', drivers="GeoJSO
 gdf_sidewalks = url_sidewalks
 gdf_streetlights = url_streetlights
 
-st.text("The city of Champaign is a city located in Champaign county, which is in the state of Illinois.")
-st.markdown("""Being the fourth most populous city in the state of Illinois outside of the Chicagoland,
-            Champaign is the principal city of the Urbana-Champaign area.""")
+st.text("The city of Champaign is a city located in Champaign county, which is located in the state of Illinois (in the east-central Illinois area).")
+st.markdown("""In terms of how large Champaign is, the city website states "Champaign is [Illinois'] 10-th largest city and 
+            the third-largest outside the Chicago region" (champaignil.gov).""")
 
 #The plots here serves as one of a contextual visualization where the city of champaign is located
-st.image("champaign overview map.png", caption="Champaign City General Location", width=400)
-st.image("champaign map 2.png", caption="Map of Champaign on Google Map")
-st.image("champaign-location-map-il.jpg", caption="Map of Champaign")
+st.header("Maps of Champaign, IL")
+st.subheader("Three visual maps showing where Champaign, IL is located")
+
+st.text("Map #1 - Google Map Overview")
+st.image("champaign overview map.png", caption="Champaign City General Location Compared to where Chicago is on Google Map", width=400)
+st.text("In terms of how far of a drive from Chicago to Champaign, it is a 2 hours and 12 minutes drive (may vary as the result of traffic.)")
+
+st.text("Map #2 - Champaign Google Map")
+st.image("champaign map 2.png", caption="Map of Champaign on Google Map", width=400)
+st.text("Another Google Map image of Champaign, but only the overview.")
+
+st.text("Map #3 - World Location")
+st.image("champaign-location-map-il.jpg", caption="Map of Champaign World View", width=400)
+st.text("A map of the United States showing where Champaign is.")
 
 #The plots that serves as contextual visualization
 #No.1 - For the sidewalks
+st.header("Geographical data of Champaign's sidewalks and streetlights")
+st.text("Below are two geographical maps of Champaign's sidewalks and streetlights.")
 fig1, ax1 = plt.subplots(figsize = (10,10))
 gdf_sidewalks.plot(ax=ax1, color='blue', linewidth=0.8)
 ax1.set_title("Figure 1 - Sidewalks in Champaign")
@@ -56,6 +69,8 @@ st.pyplot(fig2)
 st.markdown("""This visualization here displays the streetlights that are present all in the city of Champaign. 
             Unlike the sidewalks, this one is the clusters that 
             shows where the streetlights are present in Champaign.""")
+
+st.text("Overall, these two visualizations of Champaign's streetlights and sidewalks are meant to serve as geographic context.")
 
 st.header("Background")
 st.caption("Explaining the purpose of these visualizations.")
@@ -147,14 +162,16 @@ st.markdown("""
             - Cobra/Teardrop: A combination of a Cobra and Teardrop design.
             - Teardrop/Teardrop: A more decorative form of a normal teardrop type.
             - Other: A category where the streetlights' luminiare type does not fit or match the description of the other categories of luminiare type.
-            - _____/Missing_Values: A category where the streetlights are documented, but they are flagged as NaN due to missing values.
+            - _____/Missing_Values: A category where the streetlights are documented, but they are flagged as NaN (or not available) due to missing values.
             """)
             
 st.markdown("""
             In summary, luminaires are fundamental to what is needed in a streetlight, as they are crucial for providing light
              at night. City workers and electricians are often interacting with streetlights in terms of maintenance, 
-             and knowing where the streetlights are
-             and their luminaire type can be beneficial to providing Champaign with proper night safety.""")
+             and knowing where the streetlights are and their luminaire type can be beneficial to providing 
+             Champaign with proper night safety. While sidewalks are important in terms of traveling on foot safety, streetlights
+             are considered more crucial due to provoiding light in the dark, making people feel more safe, reduce any risk of people 
+             falling at night, and generally help both drivers and night walkers at night.""")
              
 #The citations of the data sources that are used (the end portion)
 st.header("Sources")
@@ -175,10 +192,11 @@ st.markdown("""
                 - Streetlights geo dataset: https://gis-cityofchampaign.opendata.arcgis.com/datasets/e7aaa7626af546a28f5fe0639e2ce7b2/explore?location=40.112382%2C-88.272814%2C12
             """)
 
-st.markdown("""
-            Citations:
-                - Street lighting luminaire - illuminating engineering society. (n.d.). https://ies.org/definitions/street-lighting-luminaire/ 
-                - Ballast - Illuminating Engineering Society. (n.d.-a). https://ies.org/definitions/ballast/ 
+st.text("Citations:")
+st.markdown("""        
+            - Street lighting luminaire - illuminating engineering society. (n.d.). https://ies.org/definitions/street-lighting-luminaire/ 
+            - Ballast - Illuminating Engineering Society. (n.d.-a). https://ies.org/definitions/ballast/ 
+            - Choose champaign. City of Champaign. (2026, July 21). https://champaignil.gov/planning/business-portal/choose-champaign/ 
             """)
 #Columns
 
